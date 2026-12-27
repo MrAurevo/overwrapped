@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="docs/demo.gif" width="360" alt="Three layers of wrapping paper are torn off a parcel by hand until a message appears">
-  <br><a href="https://mr-aurevo-x.github.io/overwrapped/"><b>Wrap something for someone</b></a>
+  <br><a href="https://mraurevo.com/overwrapped/"><b>Wrap something for someone</b></a>
 </p>
 
 To read you, the other person has to tear through 3, 7 or 12 layers of wrapping paper, by hand. Then they get a button to take revenge.
