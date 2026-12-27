@@ -28,6 +28,13 @@ npm test
 
 The paper is a mesh of about a thousand triangles, glued to the parcel. Pulling stretches it. Where it stretches too much, either the glue gives way and the paper peels, or a point splits in two and the paper rips. Tape is simply stronger glue on stronger paper. See [`js/paper.js`](js/paper.js).
 
+## Disclaimer
+
+> [!IMPORTANT]
+> **Provided as is, without warranty of any kind.** You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data.
+>
+> **The only official source is [this repository](https://github.com/MrAurevo/overwrapped).** The author is not responsible for copies, modified versions or downloads offered anywhere else.
+
 ## License
 
 MIT
